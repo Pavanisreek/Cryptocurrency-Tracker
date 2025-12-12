@@ -1,0 +1,105 @@
+/* Write your CSS code here */
+.con1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 80%;
+}
+
+.head12 {
+  text-align: center;
+  color: #00e7ff;
+  font-size: 28px;
+  font-weight: bold;
+  margin: 4px;
+}
+
+@media (min-width: 576px) {
+  .head12 {
+    font-size: 48px;
+  }
+}
+
+.cryptocurrency-img {
+  width: 330px;
+}
+
+@media (min-width: 992px) {
+  .cryptocurrency-img {
+    width: 950px;
+  }
+}
+
+.con23 {
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+  border: 4px solid #00e7ff;
+  border-radius: 8px;
+  margin-top: 48px;
+}
+
+.con11 {
+  display: flex;
+  justify-content: space-between;
+  background-color: #092e33;
+  padding: 8px;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+@media (min-width: 576px) {
+  .con11 {
+    padding: 16px;
+    padding-left: 48px;
+    padding-right: 48px;
+  }
+}
+
+.para {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0px;
+}
+
+@media (min-width: 576px) {
+  .para {
+    font-size: 24px;
+  }
+}
+
+.con21 {
+  display: flex;
+  align-items: center;
+}
+
+.para1 {
+  text-align: right;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+  width: 52px;
+  margin: 0px;
+  margin-left: 8px;
+}
+
+@media (min-width: 576px) {
+  .para1 {
+    font-size: 24px;
+    width: 72px;
+    margin-left: 48px;
+  }
+}
+
+.ulCon {
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+@media (min-width: 576px) {
+  .ulCon {
+    padding-left: 48px;
+    padding-right: 48px;
+  }
+}
